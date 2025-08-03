@@ -1,0 +1,371 @@
+{
+  "players": [
+    {
+      "id": "player_captain_nova",
+      "username": "CaptainNova",
+      "email": "nova@spacegame.test",
+      "stats": {
+        "credits": 2450,
+        "turns": 47,
+        "awareness": 73,
+        "karma": 8
+      },
+      "location": {
+        "type": "port",
+        "port_id": "port_yiva",
+        "ship_id": "ship_001"
+      },
+      "faction": {
+        "primary": "traders_guild",
+        "reputation": {
+          "traders_guild": 15,
+          "miners_union": 3,
+          "patrol_corps": -2,
+          "pirates": -8
+        }
+      },
+      "owned_ports": ["port_yiva"],
+      "active_tasks": [
+        {
+          "type": "trading",
+          "description": "Deliver iron to Port Semi",
+          "target_port": "port_semi",
+          "resource": "iron",
+          "quantity": 15,
+          "reward": 300
+        }
+      ],
+      "achievements": [
+        "first_trade",
+        "port_owner",
+        "explorer_bronze"
+      ],
+      "created_at": "2024-01-15T08:30:00Z",
+      "last_active": "2024-01-20T14:22:00Z",
+      "game_settings": {
+        "notifications": true,
+        "auto_turn_advance": false,
+        "ui_theme": "dark"
+      }
+    },
+    {
+      "id": "player_captain_stardust",
+      "username": "StardustMiner",
+      "email": "stardust@spacegame.test",
+      "stats": {
+        "credits": 5890,
+        "turns": 89,
+        "awareness": 91,
+        "karma": 12
+      },
+      "location": {
+        "type": "mining",
+        "planet": "Suciqa",
+        "moon": "Xoge",
+        "ship_id": "ship_002",
+        "turns_remaining": 2
+      },
+      "faction": {
+        "primary": "miners_union",
+        "reputation": {
+          "traders_guild": 5,
+          "miners_union": 23,
+          "patrol_corps": 7,
+          "pirates": -3
+        }
+      },
+      "owned_ports": ["port_xoge"],
+      "active_tasks": [
+        {
+          "type": "mining",
+          "description": "Extract titanium from Xoge",
+          "target_quantity": 25,
+          "current_progress": 22,
+          "turns_remaining": 2
+        },
+        {
+          "type": "port_management",
+          "description": "Upgrade Port Xoge capacity",
+          "target_level": 2,
+          "cost": 1000,
+          "funding_progress": 750
+        }
+      ],
+      "achievements": [
+        "first_trade",
+        "miner_bronze",
+        "miner_silver",
+        "port_owner",
+        "resource_tycoon"
+      ],
+      "created_at": "2024-01-10T12:15:00Z",
+      "last_active": "2024-01-20T16:45:00Z",
+      "game_settings": {
+        "notifications": true,
+        "auto_turn_advance": true,
+        "ui_theme": "dark"
+      }
+    },
+    {
+      "id": "player_captain_explorer",
+      "username": "CosmicExplorer",
+      "email": "explorer@spacegame.test",
+      "stats": {
+        "credits": 3210,
+        "turns": 156,
+        "awareness": 98,
+        "karma": 25
+      },
+      "location": {
+        "type": "transit",
+        "from_port": "port_zoje",
+        "to_port": "port_tifi",
+        "ship_id": "ship_003",
+        "turns_remaining": 3
+      },
+      "faction": {
+        "primary": "patrol_corps",
+        "reputation": {
+          "traders_guild": 8,
+          "miners_union": 12,
+          "patrol_corps": 31,
+          "pirates": -15
+        }
+      },
+      "owned_ports": ["port_zoje"],
+      "active_tasks": [
+        {
+          "type": "patrol",
+          "description": "Security sweep of Ranixo system",
+          "target_area": "ranixo_system",
+          "turns_remaining": 5,
+          "reward": 800
+        },
+        {
+          "type": "transport",
+          "description": "Escort trade convoy to Port Tifi",
+          "convoy_id": "convoy_alpha",
+          "destination": "port_tifi"
+        }
+      ],
+      "achievements": [
+        "first_trade",
+        "explorer_bronze",
+        "explorer_silver",
+        "explorer_gold",
+        "port_owner",
+        "peacekeeper",
+        "high_karma"
+      ],
+      "created_at": "2024-01-05T09:00:00Z",
+      "last_active": "2024-01-20T18:12:00Z",
+      "game_settings": {
+        "notifications": false,
+        "auto_turn_advance": false,
+        "ui_theme": "dark"
+      }
+    },
+    {
+      "id": "player_captain_rogue",
+      "username": "RogueTrader",
+      "email": "rogue@spacegame.test",
+      "stats": {
+        "credits": 1890,
+        "turns": 34,
+        "awareness": 45,
+        "karma": -5
+      },
+      "location": {
+        "type": "port",
+        "port_id": "port_wiga",
+        "ship_id": "ship_004"
+      },
+      "faction": {
+        "primary": "pirates",
+        "reputation": {
+          "traders_guild": -12,
+          "miners_union": -8,
+          "patrol_corps": -18,
+          "pirates": 14
+        }
+      },
+      "owned_ports": [],
+      "active_tasks": [
+        {
+          "type": "smuggling",
+          "description": "Transport contraband to outer rim",
+          "target_port": "port_viza",
+          "risk_level": "high",
+          "reward": 1200
+        }
+      ],
+      "achievements": [
+        "first_trade",
+        "troublemaker"
+      ],
+      "created_at": "2024-01-18T20:30:00Z",
+      "last_active": "2024-01-20T11:05:00Z",
+      "game_settings": {
+        "notifications": true,
+        "auto_turn_advance": false,
+        "ui_theme": "dark"
+      }
+    },
+    {
+      "id": "player_captain_rocket",
+      "username": "RocketScientist",
+      "email": "rocket@spacegame.test",
+      "stats": {
+        "credits": 125,
+        "turns": 12,
+        "awareness": 28,
+        "karma": 15
+      },
+      "location": {
+        "type": "port",
+        "port_id": "port_hewe",
+        "ship_id": "ship_005"
+      },
+      "faction": {
+        "primary": "traders_guild",
+        "reputation": {
+          "traders_guild": 2,
+          "miners_union": 1,
+          "patrol_corps": 3,
+          "pirates": 0
+        }
+      },
+      "owned_ports": ["port_hewe"],
+      "active_tasks": [
+        {
+          "type": "port_development",
+          "description": "Establish basic services at Port Hewe",
+          "required_credits": 1000,
+          "current_funding": 125
+        }
+      ],
+      "achievements": [
+        "first_trade",
+        "port_owner"
+      ],
+      "created_at": "2024-01-19T14:00:00Z",
+      "last_active": "2024-01-20T19:30:00Z",
+      "game_settings": {
+        "notifications": true,
+        "auto_turn_advance": false,
+        "ui_theme": "dark"
+      }
+    }
+  ],
+  "factions": {
+    "traders_guild": {
+      "name": "Traders Guild",
+      "description": "Commercial alliance focused on peaceful trade and economic growth",
+      "benefits": {
+        "trade_bonus": 0.1,
+        "port_discounts": 0.05,
+        "exclusive_routes": true
+      },
+      "reputation_effects": {
+        "positive": "Better trade prices and exclusive trading opportunities",
+        "negative": "Reduced trade efficiency and blocked commercial routes"
+      }
+    },
+    "miners_union": {
+      "name": "Miners Union",
+      "description": "Coalition of mining specialists and resource extractors",
+      "benefits": {
+        "mining_bonus": 0.15,
+        "equipment_discounts": 0.1,
+        "resource_intel": true
+      },
+      "reputation_effects": {
+        "positive": "Enhanced mining efficiency and priority resource access",
+        "negative": "Restricted mining rights and equipment availability"
+      }
+    },
+    "patrol_corps": {
+      "name": "Patrol Corps",
+      "description": "Security force maintaining order and protecting trade routes",
+      "benefits": {
+        "security_clearance": true,
+        "combat_support": 0.2,
+        "law_enforcement": true
+      },
+      "reputation_effects": {
+        "positive": "Access to restricted areas and combat assistance",
+        "negative": "Increased scrutiny and potential legal troubles"
+      }
+    },
+    "pirates": {
+      "name": "Pirates",
+      "description": "Lawless raiders operating outside legitimate authority",
+      "benefits": {
+        "contraband_access": true,
+        "stealth_bonus": 0.1,
+        "raid_opportunities": true
+      },
+      "reputation_effects": {
+        "positive": "Access to black market and raiding missions",
+        "negative": "Hostile reception at legitimate ports and increased patrols"
+      }
+    }
+  },
+  "achievements": {
+    "first_trade": {
+      "name": "First Trade",
+      "description": "Complete your first trading transaction",
+      "reward_credits": 50
+    },
+    "explorer_bronze": {
+      "name": "System Explorer",
+      "description": "Visit 5 different ports",
+      "reward_credits": 100
+    },
+    "explorer_silver": {
+      "name": "Stellar Navigator",
+      "description": "Visit 15 different ports",
+      "reward_credits": 300
+    },
+    "explorer_gold": {
+      "name": "Cosmic Wanderer",
+      "description": "Visit all ports in the system",
+      "reward_credits": 1000
+    },
+    "miner_bronze": {
+      "name": "Rock Breaker",
+      "description": "Mine 100 tons of resources",
+      "reward_credits": 200
+    },
+    "miner_silver": {
+      "name": "Deep Miner",
+      "description": "Mine 500 tons of resources",
+      "reward_credits": 500
+    },
+    "port_owner": {
+      "name": "Port Owner",
+      "description": "Purchase your first port",
+      "reward_credits": 500
+    },
+    "resource_tycoon": {
+      "name": "Resource Tycoon",
+      "description": "Accumulate 10,000 credits through trading",
+      "reward_credits": 1000
+    },
+    "peacekeeper": {
+      "name": "Peacekeeper",
+      "description": "Complete 10 patrol missions",
+      "reward_credits": 750
+    },
+    "high_karma": {
+      "name": "Stellar Citizen",
+      "description": "Achieve karma rating of 20 or higher",
+      "reward_credits": 500
+    },
+    "troublemaker": {
+      "name": "Troublemaker",
+      "description": "Achieve negative karma rating of -10 or lower",
+      "reward_credits": 200
+    }
+  }
+}

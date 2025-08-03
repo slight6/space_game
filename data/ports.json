@@ -1,0 +1,496 @@
+{
+  "system_id": "zepiyu",
+  "ports": [
+    {
+      "id": "port_roca",
+      "name": "Port Roca",
+      "location": {
+        "planet": "Veheru",
+        "moon": "Roca",
+        "coordinates": {
+          "planet_distance_AU": 37.29,
+          "moon_orbit": 4
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 2,
+        "max_ships": 5,
+        "upgrade_level": 1
+      },
+      "finances": {
+        "port_credits": 1250,
+        "docking_fee": 1,
+        "total_dockings": 1250
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_semi",
+      "name": "Port Semi",
+      "location": {
+        "planet": "Xesice",
+        "moon": "Semi",
+        "coordinates": {
+          "planet_distance_AU": 7.13,
+          "moon_orbit": 4
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 1,
+        "max_ships": 8,
+        "upgrade_level": 2
+      },
+      "finances": {
+        "port_credits": 3420,
+        "docking_fee": 1,
+        "total_dockings": 3420
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_yiva",
+      "name": "Port Yiva",
+      "location": {
+        "planet": "Texehi",
+        "moon": "Yiva",
+        "coordinates": {
+          "planet_distance_AU": 28.54,
+          "moon_orbit": 6
+        }
+      },
+      "owner": "player_captain_nova",
+      "capacity": {
+        "current_ships": 0,
+        "max_ships": 3,
+        "upgrade_level": 1
+      },
+      "finances": {
+        "port_credits": 89,
+        "docking_fee": 1,
+        "total_dockings": 89
+      },
+      "services": {
+        "refueling": true,
+        "repairs": false,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": false,
+        "karma_requirement": 1,
+        "restricted_players": ["player_captain_rogue"]
+      }
+    },
+    {
+      "id": "port_wiga",
+      "name": "Port Wiga",
+      "location": {
+        "planet": "Qozato",
+        "moon": "Wiga",
+        "coordinates": {
+          "planet_distance_AU": 48.11,
+          "moon_orbit": 1
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 3,
+        "max_ships": 12,
+        "upgrade_level": 3
+      },
+      "finances": {
+        "port_credits": 8950,
+        "docking_fee": 1,
+        "total_dockings": 8950
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_feru",
+      "name": "Port Feru",
+      "location": {
+        "planet": "Wifuxi",
+        "moon": "Feru",
+        "coordinates": {
+          "planet_distance_AU": 28.52,
+          "moon_orbit": 17
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 7,
+        "max_ships": 10,
+        "upgrade_level": 2
+      },
+      "finances": {
+        "port_credits": 5670,
+        "docking_fee": 1,
+        "total_dockings": 5670
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_xoge",
+      "name": "Port Xoge",
+      "location": {
+        "planet": "Suciqa",
+        "moon": "Xoge",
+        "coordinates": {
+          "planet_distance_AU": 31.19,
+          "moon_orbit": 9
+        }
+      },
+      "owner": "player_captain_stardust",
+      "capacity": {
+        "current_ships": 1,
+        "max_ships": 4,
+        "upgrade_level": 1
+      },
+      "finances": {
+        "port_credits": 234,
+        "docking_fee": 1,
+        "total_dockings": 234
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": false,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_tifi",
+      "name": "Port Tifi",
+      "location": {
+        "planet": "Ranixo",
+        "moon": "Tifi",
+        "coordinates": {
+          "planet_distance_AU": 17.49,
+          "moon_orbit": 6
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 4,
+        "max_ships": 15,
+        "upgrade_level": 4
+      },
+      "finances": {
+        "port_credits": 12450,
+        "docking_fee": 1,
+        "total_dockings": 12450
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_tozu",
+      "name": "Port Tozu",
+      "location": {
+        "planet": "Yimiwe",
+        "moon": "Tozu",
+        "coordinates": {
+          "planet_distance_AU": 13.0,
+          "moon_orbit": 10
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 6,
+        "max_ships": 20,
+        "upgrade_level": 5
+      },
+      "finances": {
+        "port_credits": 18900,
+        "docking_fee": 1,
+        "total_dockings": 18900
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_zoje",
+      "name": "Port Zoje",
+      "location": {
+        "planet": "Liviku",
+        "moon": "Zoje",
+        "coordinates": {
+          "planet_distance_AU": 28.36,
+          "moon_orbit": 4
+        }
+      },
+      "owner": "player_captain_explorer",
+      "capacity": {
+        "current_ships": 2,
+        "max_ships": 6,
+        "upgrade_level": 2
+      },
+      "finances": {
+        "port_credits": 567,
+        "docking_fee": 1,
+        "total_dockings": 567
+      },
+      "services": {
+        "refueling": true,
+        "repairs": false,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": false,
+        "karma_requirement": 5,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_viza",
+      "name": "Port Viza",
+      "location": {
+        "planet": "Xakobu",
+        "moon": "Viza",
+        "coordinates": {
+          "planet_distance_AU": 49.45,
+          "moon_orbit": 1
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 1,
+        "max_ships": 7,
+        "upgrade_level": 2
+      },
+      "finances": {
+        "port_credits": 2890,
+        "docking_fee": 1,
+        "total_dockings": 2890
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_jayi",
+      "name": "Port Jayi",
+      "location": {
+        "planet": "Galiye",
+        "moon": "Jayi",
+        "coordinates": {
+          "planet_distance_AU": 4.59,
+          "moon_orbit": 4
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 8,
+        "max_ships": 25,
+        "upgrade_level": 6
+      },
+      "finances": {
+        "port_credits": 25600,
+        "docking_fee": 1,
+        "total_dockings": 25600
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_qaqu",
+      "name": "Port Qaqu",
+      "location": {
+        "planet": "Zosona",
+        "moon": "Qaqu",
+        "coordinates": {
+          "planet_distance_AU": 6.42,
+          "moon_orbit": 5
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 3,
+        "max_ships": 9,
+        "upgrade_level": 2
+      },
+      "finances": {
+        "port_credits": 4120,
+        "docking_fee": 1,
+        "total_dockings": 4120
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_guxe",
+      "name": "Port Guxe",
+      "location": {
+        "planet": "Kedudu",
+        "moon": "Guxe",
+        "coordinates": {
+          "planet_distance_AU": 15.81,
+          "moon_orbit": 3
+        }
+      },
+      "owner": "government",
+      "capacity": {
+        "current_ships": 5,
+        "max_ships": 12,
+        "upgrade_level": 3
+      },
+      "finances": {
+        "port_credits": 7800,
+        "docking_fee": 1,
+        "total_dockings": 7800
+      },
+      "services": {
+        "refueling": true,
+        "repairs": true,
+        "trading": true,
+        "ship_upgrades": true
+      },
+      "access_control": {
+        "public_access": true,
+        "karma_requirement": 0,
+        "restricted_players": []
+      }
+    },
+    {
+      "id": "port_hewe",
+      "name": "Port Hewe",
+      "location": {
+        "planet": "Bekofe",
+        "moon": "Hewe",
+        "coordinates": {
+          "planet_distance_AU": 19.86,
+          "moon_orbit": 3
+        }
+      },
+      "owner": "player_captain_rocket",
+      "capacity": {
+        "current_ships": 0,
+        "max_ships": 2,
+        "upgrade_level": 1
+      },
+      "finances": {
+        "port_credits": 45,
+        "docking_fee": 1,
+        "total_dockings": 45
+      },
+      "services": {
+        "refueling": false,
+        "repairs": false,
+        "trading": true,
+        "ship_upgrades": false
+      },
+      "access_control": {
+        "public_access": false,
+        "karma_requirement": 10,
+        "restricted_players": []
+      }
+    }
+  ],
+  "port_upgrade_costs": {
+    "capacity_increase": {
+      "level_1_to_2": 1000,
+      "level_2_to_3": 2500,
+      "level_3_to_4": 5000,
+      "level_4_to_5": 10000,
+      "level_5_to_6": 20000,
+      "level_6_plus": 50000
+    },
+    "service_additions": {
+      "repairs": 500,
+      "ship_upgrades": 1500,
+      "refueling": 300
+    }
+  }
+}

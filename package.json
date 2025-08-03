@@ -1,0 +1,28 @@
+{
+  "name": "space-adventure-game",
+  "version": "1.0.0",
+  "description": "A text-based, web-based, turn-based, multiplayer space adventure game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "bcrypt": "^5.1.1",
+    "pg": "^8.11.3",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "space",
+    "web"
+  ],
+  "author": "Jason",
+  "license": "MIT"
+}

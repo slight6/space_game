@@ -1,0 +1,332 @@
+{
+  "ship_types": {
+    "shuttle": {
+      "name": "Shuttle",
+      "stats": {
+        "cargo_capacity": 10,
+        "crew_capacity": 2,
+        "fuel_capacity": 50,
+        "hull_strength": 25,
+        "torpedo_hardpoints": 0,
+        "mining_efficiency": 0.5
+      },
+      "cost": 1000,
+      "description": "Basic starter ship for new captains. Limited cargo and no weapon capabilities.",
+      "upgrade_paths": ["cargo_pod", "light_freighter"]
+    },
+    "light_freighter": {
+      "name": "Light Freighter",
+      "stats": {
+        "cargo_capacity": 25,
+        "crew_capacity": 4,
+        "fuel_capacity": 100,
+        "hull_strength": 50,
+        "torpedo_hardpoints": 1,
+        "mining_efficiency": 0.7
+      },
+      "cost": 3500,
+      "description": "Versatile transport ship with modest cargo space and basic defensive capabilities.",
+      "upgrade_paths": ["heavy_freighter", "mining_vessel", "patrol_craft"]
+    },
+    "heavy_freighter": {
+      "name": "Heavy Freighter",
+      "stats": {
+        "cargo_capacity": 75,
+        "crew_capacity": 8,
+        "fuel_capacity": 200,
+        "hull_strength": 100,
+        "torpedo_hardpoints": 2,
+        "mining_efficiency": 0.8
+      },
+      "cost": 12000,
+      "description": "Large cargo vessel designed for bulk transport and long-range trading missions.",
+      "upgrade_paths": ["super_freighter", "armed_transport"]
+    },
+    "mining_vessel": {
+      "name": "Mining Vessel",
+      "stats": {
+        "cargo_capacity": 40,
+        "crew_capacity": 6,
+        "fuel_capacity": 150,
+        "hull_strength": 75,
+        "torpedo_hardpoints": 1,
+        "mining_efficiency": 1.5
+      },
+      "cost": 8000,
+      "description": "Specialized ship with enhanced mining equipment and ore processing capabilities.",
+      "upgrade_paths": ["industrial_miner", "deep_core_miner"]
+    },
+    "patrol_craft": {
+      "name": "Patrol Craft",
+      "stats": {
+        "cargo_capacity": 15,
+        "crew_capacity": 3,
+        "fuel_capacity": 80,
+        "hull_strength": 60,
+        "torpedo_hardpoints": 3,
+        "mining_efficiency": 0.3
+      },
+      "cost": 6500,
+      "description": "Fast, maneuverable combat vessel designed for security and enforcement operations.",
+      "upgrade_paths": ["fighter", "corvette"]
+    },
+    "fighter": {
+      "name": "Fighter",
+      "stats": {
+        "cargo_capacity": 5,
+        "crew_capacity": 1,
+        "fuel_capacity": 40,
+        "hull_strength": 30,
+        "torpedo_hardpoints": 2,
+        "mining_efficiency": 0.1
+      },
+      "cost": 4000,
+      "description": "Single-pilot combat ship optimized for speed and firepower over cargo capacity.",
+      "upgrade_paths": ["interceptor", "bomber"]
+    },
+    "corvette": {
+      "name": "Corvette",
+      "stats": {
+        "cargo_capacity": 20,
+        "crew_capacity": 5,
+        "fuel_capacity": 120,
+        "hull_strength": 90,
+        "torpedo_hardpoints": 4,
+        "mining_efficiency": 0.4
+      },
+      "cost": 15000,
+      "description": "Multi-role warship balancing firepower, defense, and utility capabilities.",
+      "upgrade_paths": ["destroyer", "cruiser"]
+    },
+    "cargo_pod": {
+      "name": "Cargo Pod",
+      "stats": {
+        "cargo_capacity": 35,
+        "crew_capacity": 2,
+        "fuel_capacity": 60,
+        "hull_strength": 20,
+        "torpedo_hardpoints": 0,
+        "mining_efficiency": 0.4
+      },
+      "cost": 2000,
+      "description": "Stripped-down cargo hauler with maximum storage space but minimal defenses.",
+      "upgrade_paths": ["light_freighter"]
+    }
+  },
+  "ship_upgrades": {
+    "cargo_expansion": {
+      "name": "Cargo Expansion Module",
+      "cost": 1500,
+      "effect": {
+        "cargo_capacity": 10
+      },
+      "description": "Increases cargo capacity by 10 units"
+    },
+    "fuel_tank_upgrade": {
+      "name": "Extended Fuel Tanks",
+      "cost": 2000,
+      "effect": {
+        "fuel_capacity": 50
+      },
+      "description": "Increases fuel capacity by 50 units"
+    },
+    "hull_reinforcement": {
+      "name": "Hull Reinforcement",
+      "cost": 3000,
+      "effect": {
+        "hull_strength": 25
+      },
+      "description": "Increases hull strength by 25 points"
+    },
+    "crew_quarters": {
+      "name": "Additional Crew Quarters",
+      "cost": 2500,
+      "effect": {
+        "crew_capacity": 2
+      },
+      "description": "Increases crew capacity by 2"
+    },
+    "mining_laser_upgrade": {
+      "name": "Enhanced Mining Laser",
+      "cost": 4000,
+      "effect": {
+        "mining_efficiency": 0.3
+      },
+      "description": "Increases mining efficiency by 0.3"
+    },
+    "torpedo_hardpoint": {
+      "name": "Torpedo Hardpoint Installation",
+      "cost": 5000,
+      "effect": {
+        "torpedo_hardpoints": 1
+      },
+      "description": "Adds one torpedo hardpoint"
+    }
+  },
+  "sample_player_ships": [
+    {
+      "id": "ship_001",
+      "owner": "player_captain_nova",
+      "name": "Stellar Wind",
+      "type": "light_freighter",
+      "location": {
+        "type": "port",
+        "port_id": "port_yiva"
+      },
+      "current_stats": {
+        "cargo_capacity": 35,
+        "crew_capacity": 4,
+        "fuel_capacity": 100,
+        "hull_strength": 50,
+        "torpedo_hardpoints": 1,
+        "mining_efficiency": 0.7,
+        "current_fuel": 78,
+        "current_hull": 50,
+        "current_crew": 3
+      },
+      "cargo": [
+        {
+          "resource": "iron",
+          "quantity": 15
+        },
+        {
+          "resource": "water",
+          "quantity": 8
+        }
+      ],
+      "crew": [
+        {
+          "name": "Marcus Steel",
+          "role": "pilot",
+          "efficiency": 0.9
+        },
+        {
+          "name": "Sarah Chen",
+          "role": "engineer",
+          "efficiency": 0.85
+        },
+        {
+          "name": "Zara Okafor",
+          "role": "gunner",
+          "efficiency": 0.92
+        }
+      ],
+      "upgrades": ["cargo_expansion"],
+      "torpedoes": 3
+    },
+    {
+      "id": "ship_002",
+      "owner": "player_captain_stardust",
+      "name": "Void Runner",
+      "type": "mining_vessel",
+      "location": {
+        "type": "mining",
+        "planet": "Suciqa",
+        "moon": "Xoge",
+        "turns_remaining": 2
+      },
+      "current_stats": {
+        "cargo_capacity": 40,
+        "crew_capacity": 6,
+        "fuel_capacity": 150,
+        "hull_strength": 75,
+        "torpedo_hardpoints": 1,
+        "mining_efficiency": 1.5,
+        "current_fuel": 134,
+        "current_hull": 68,
+        "current_crew": 5
+      },
+      "cargo": [
+        {
+          "resource": "titanium",
+          "quantity": 22
+        },
+        {
+          "resource": "rare_metals",
+          "quantity": 5
+        }
+      ],
+      "crew": [
+        {
+          "name": "Jake Morrison",
+          "role": "captain",
+          "efficiency": 0.95
+        },
+        {
+          "name": "Elena Vasquez",
+          "role": "mining_specialist",
+          "efficiency": 0.98
+        },
+        {
+          "name": "Tom Bradley",
+          "role": "engineer",
+          "efficiency": 0.87
+        },
+        {
+          "name": "Lisa Park",
+          "role": "navigator",
+          "efficiency": 0.91
+        },
+        {
+          "name": "Ahmed Hassan",
+          "role": "loader",
+          "efficiency": 0.83
+        }
+      ],
+      "upgrades": [],
+      "torpedoes": 0
+    },
+    {
+      "id": "ship_003",
+      "owner": "player_captain_explorer",
+      "name": "Horizon's Edge",
+      "type": "patrol_craft",
+      "location": {
+        "type": "transit",
+        "from_port": "port_zoje",
+        "to_port": "port_tifi",
+        "turns_remaining": 3
+      },
+      "current_stats": {
+        "cargo_capacity": 15,
+        "crew_capacity": 3,
+        "fuel_capacity": 80,
+        "hull_strength": 85,
+        "torpedo_hardpoints": 3,
+        "mining_efficiency": 0.3,
+        "current_fuel": 45,
+        "current_hull": 85,
+        "current_crew": 3
+      },
+      "cargo": [
+        {
+          "resource": "fuel",
+          "quantity": 10
+        },
+        {
+          "resource": "torpedoes",
+          "quantity": 2
+        }
+      ],
+      "crew": [
+        {
+          "name": "Captain Rex",
+          "role": "captain",
+          "efficiency": 0.94
+        },
+        {
+          "name": "Nova Strike",
+          "role": "gunner",
+          "efficiency": 0.96
+        },
+        {
+          "name": "Echo Prime",
+          "role": "navigator",
+          "efficiency": 0.89
+        }
+      ],
+      "upgrades": ["hull_reinforcement"],
+      "torpedoes": 8
+    }
+  ]
+}

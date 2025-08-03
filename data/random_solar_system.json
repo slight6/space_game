@@ -1,0 +1,3119 @@
+{
+  "system_name": "Zepiyu",
+  "star": {
+    "name": "Bexafa",
+    "type": "White Dwarf",
+    "mass_solar": 2.99,
+    "luminosity": 4.22
+  },
+  "planets": [
+    {
+      "name": "Veheru",
+      "type": "Desert",
+      "distance_from_star_AU": 37.29,
+      "gravity": 1.39,
+      "atmosphere": [
+        "Ammonia",
+        "Hydrogen"
+      ],
+      "trade_elements": [
+        "Francium",
+        "Bromine",
+        "Oxygen",
+        "Silicon",
+        "Germanium",
+        "Cobalt",
+        "Gold",
+        "Lithium",
+        "Tantalum",
+        "Hafnium",
+        "Tin",
+        "Tellurium",
+        "Erbium",
+        "Platinum",
+        "Iodine",
+        "Bismuth",
+        "Actinium",
+        "Argon",
+        "Titanium",
+        "Krypton",
+        "Terbium",
+        "Dysprosium",
+        "Calcium",
+        "Scandium",
+        "Holmium",
+        "Gadolinium",
+        "Rhodium",
+        "Selenium",
+        "Cadmium",
+        "Strontium",
+        "Rhenium",
+        "Protactinium"
+      ],
+      "moons": [
+        {
+          "name": "Riye",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Barium",
+              "quantity_tons": 138200
+            },
+            {
+              "element": "Palladium",
+              "quantity_tons": 736075
+            },
+            {
+              "element": "Manganese",
+              "quantity_tons": 155989
+            }
+          ]
+        },
+        {
+          "name": "Vafi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 514433
+            },
+            {
+              "element": "Hafnium",
+              "quantity_tons": 719642
+            },
+            {
+              "element": "Dysprosium",
+              "quantity_tons": 726098
+            }
+          ]
+        },
+        {
+          "name": "Wopi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Radium",
+              "quantity_tons": 139640
+            },
+            {
+              "element": "Yttrium",
+              "quantity_tons": 654172
+            },
+            {
+              "element": "Zinc",
+              "quantity_tons": 310582
+            }
+          ]
+        },
+        {
+          "name": "Roca",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Bismuth",
+              "quantity_tons": 835584
+            },
+            {
+              "element": "Platinum",
+              "quantity_tons": 761763
+            },
+            {
+              "element": "Molybdenum",
+              "quantity_tons": 14968
+            }
+          ]
+        },
+        {
+          "name": "Bace",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Oxygen",
+              "quantity_tons": 469205
+            },
+            {
+              "element": "Bismuth",
+              "quantity_tons": 593055
+            },
+            {
+              "element": "Europium",
+              "quantity_tons": 58174
+            }
+          ]
+        },
+        {
+          "name": "Cuvo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Promethium",
+              "quantity_tons": 708114
+            },
+            {
+              "element": "Bismuth",
+              "quantity_tons": 277538
+            },
+            {
+              "element": "Actinium",
+              "quantity_tons": 444127
+            }
+          ]
+        },
+        {
+          "name": "Xeta",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Radon",
+              "quantity_tons": 6635
+            },
+            {
+              "element": "Astatine",
+              "quantity_tons": 919813
+            },
+            {
+              "element": "Osmium",
+              "quantity_tons": 569919
+            }
+          ]
+        },
+        {
+          "name": "Qinu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Osmium",
+              "quantity_tons": 162915
+            },
+            {
+              "element": "Tellurium",
+              "quantity_tons": 507998
+            },
+            {
+              "element": "Rhenium",
+              "quantity_tons": 462407
+            }
+          ]
+        },
+        {
+          "name": "Papi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Thorium",
+              "quantity_tons": 732372
+            },
+            {
+              "element": "Gallium",
+              "quantity_tons": 18742
+            },
+            {
+              "element": "Magnesium",
+              "quantity_tons": 577290
+            }
+          ]
+        },
+        {
+          "name": "Lavu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Scandium",
+              "quantity_tons": 801056
+            },
+            {
+              "element": "Aluminum",
+              "quantity_tons": 172645
+            },
+            {
+              "element": "Phosphorus",
+              "quantity_tons": 592041
+            }
+          ]
+        },
+        {
+          "name": "Sezu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Gallium",
+              "quantity_tons": 865822
+            },
+            {
+              "element": "Barium",
+              "quantity_tons": 181869
+            },
+            {
+              "element": "Palladium",
+              "quantity_tons": 189618
+            }
+          ]
+        },
+        {
+          "name": "Sozi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Plutonium",
+              "quantity_tons": 68024
+            },
+            {
+              "element": "Europium",
+              "quantity_tons": 168064
+            },
+            {
+              "element": "Silicon",
+              "quantity_tons": 747162
+            }
+          ]
+        },
+        {
+          "name": "Kayu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Terbium",
+              "quantity_tons": 191233
+            },
+            {
+              "element": "Titanium",
+              "quantity_tons": 314388
+            },
+            {
+              "element": "Neptunium",
+              "quantity_tons": 366021
+            }
+          ]
+        },
+        {
+          "name": "Yadi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Platinum",
+              "quantity_tons": 634636
+            },
+            {
+              "element": "Beryllium",
+              "quantity_tons": 542052
+            },
+            {
+              "element": "Actinium",
+              "quantity_tons": 120262
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xesice",
+      "type": "Habitable",
+      "distance_from_star_AU": 7.13,
+      "gravity": 0.98,
+      "atmosphere": [
+        "Nitrogen",
+        "Sulfur Dioxide",
+        "Ammonia"
+      ],
+      "trade_elements": [
+        "Rhenium",
+        "Yttrium",
+        "Lanthanum",
+        "Zirconium",
+        "Ytterbium",
+        "Lead",
+        "Uranium",
+        "Tin",
+        "Americium",
+        "Terbium",
+        "Tellurium",
+        "Zinc",
+        "Cesium",
+        "Xenon",
+        "Samarium",
+        "Arsenic",
+        "Chlorine",
+        "Francium",
+        "Copper",
+        "Protactinium",
+        "Sodium",
+        "Phosphorus",
+        "Scandium",
+        "Nickel",
+        "Strontium",
+        "Indium",
+        "Selenium",
+        "Neon",
+        "Gadolinium",
+        "Rhodium"
+      ],
+      "moons": [
+        {
+          "name": "Joki",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Nickel",
+              "quantity_tons": 473259
+            },
+            {
+              "element": "Helium",
+              "quantity_tons": 867919
+            },
+            {
+              "element": "Lithium",
+              "quantity_tons": 570122
+            }
+          ]
+        },
+        {
+          "name": "Biqa",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Technetium",
+              "quantity_tons": 939357
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 538034
+            },
+            {
+              "element": "Zirconium",
+              "quantity_tons": 281812
+            }
+          ]
+        },
+        {
+          "name": "Yake",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Vanadium",
+              "quantity_tons": 904595
+            },
+            {
+              "element": "Oxygen",
+              "quantity_tons": 571916
+            },
+            {
+              "element": "Zirconium",
+              "quantity_tons": 210749
+            }
+          ]
+        },
+        {
+          "name": "Semi",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Boron",
+              "quantity_tons": 468101
+            },
+            {
+              "element": "Chromium",
+              "quantity_tons": 570949
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 650638
+            }
+          ]
+        },
+        {
+          "name": "Ruro",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Germanium",
+              "quantity_tons": 966896
+            },
+            {
+              "element": "Yttrium",
+              "quantity_tons": 268244
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 484893
+            }
+          ]
+        },
+        {
+          "name": "Wuba",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Sodium",
+              "quantity_tons": 29638
+            },
+            {
+              "element": "Indium",
+              "quantity_tons": 13605
+            },
+            {
+              "element": "Cerium",
+              "quantity_tons": 880838
+            }
+          ]
+        },
+        {
+          "name": "Sane",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hafnium",
+              "quantity_tons": 299439
+            },
+            {
+              "element": "Gold",
+              "quantity_tons": 501186
+            },
+            {
+              "element": "Sodium",
+              "quantity_tons": 27889
+            }
+          ]
+        },
+        {
+          "name": "Vani",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hafnium",
+              "quantity_tons": 746288
+            },
+            {
+              "element": "Sulfur",
+              "quantity_tons": 919332
+            },
+            {
+              "element": "Antimony",
+              "quantity_tons": 295929
+            }
+          ]
+        },
+        {
+          "name": "Guru",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Iodine",
+              "quantity_tons": 663201
+            },
+            {
+              "element": "Silver",
+              "quantity_tons": 139141
+            },
+            {
+              "element": "Selenium",
+              "quantity_tons": 686857
+            }
+          ]
+        },
+        {
+          "name": "Foce",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Bismuth",
+              "quantity_tons": 618084
+            },
+            {
+              "element": "Cesium",
+              "quantity_tons": 757269
+            },
+            {
+              "element": "Technetium",
+              "quantity_tons": 109157
+            }
+          ]
+        },
+        {
+          "name": "Viki",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Nickel",
+              "quantity_tons": 475125
+            },
+            {
+              "element": "Manganese",
+              "quantity_tons": 438681
+            },
+            {
+              "element": "Palladium",
+              "quantity_tons": 274430
+            }
+          ]
+        },
+        {
+          "name": "Qudu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Chromium",
+              "quantity_tons": 779757
+            },
+            {
+              "element": "Iron",
+              "quantity_tons": 854525
+            },
+            {
+              "element": "Rhodium",
+              "quantity_tons": 694734
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Texehi",
+      "type": "Desert",
+      "distance_from_star_AU": 28.54,
+      "gravity": 2.32,
+      "atmosphere": [
+        "Methane",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "trade_elements": [
+        "Zirconium",
+        "Krypton",
+        "Neodymium",
+        "Potassium",
+        "Silicon",
+        "Holmium",
+        "Erbium",
+        "Plutonium",
+        "Ruthenium",
+        "Platinum",
+        "Antimony",
+        "Mercury",
+        "Tin",
+        "Protactinium",
+        "Helium",
+        "Iron",
+        "Sulfur",
+        "Chromium",
+        "Cesium",
+        "Argon",
+        "Chlorine",
+        "Promethium",
+        "Francium",
+        "Phosphorus",
+        "Osmium",
+        "Lithium",
+        "Barium",
+        "Cerium",
+        "Radium",
+        "Boron",
+        "Rubidium",
+        "Selenium",
+        "Lanthanum",
+        "Aluminum"
+      ],
+      "moons": [
+        {
+          "name": "Higo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Rhenium",
+              "quantity_tons": 116903
+            },
+            {
+              "element": "Chlorine",
+              "quantity_tons": 259552
+            },
+            {
+              "element": "Hafnium",
+              "quantity_tons": 27598
+            }
+          ]
+        },
+        {
+          "name": "Muca",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Germanium",
+              "quantity_tons": 488461
+            },
+            {
+              "element": "Iridium",
+              "quantity_tons": 522084
+            },
+            {
+              "element": "Zirconium",
+              "quantity_tons": 978552
+            }
+          ]
+        },
+        {
+          "name": "Vuje",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Magnesium",
+              "quantity_tons": 468219
+            },
+            {
+              "element": "Lanthanum",
+              "quantity_tons": 897950
+            },
+            {
+              "element": "Tin",
+              "quantity_tons": 724949
+            }
+          ]
+        },
+        {
+          "name": "Zagi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Holmium",
+              "quantity_tons": 148739
+            },
+            {
+              "element": "Promethium",
+              "quantity_tons": 674453
+            },
+            {
+              "element": "Gold",
+              "quantity_tons": 592027
+            }
+          ]
+        },
+        {
+          "name": "Dale",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Protactinium",
+              "quantity_tons": 535097
+            },
+            {
+              "element": "Zinc",
+              "quantity_tons": 608755
+            },
+            {
+              "element": "Molybdenum",
+              "quantity_tons": 395868
+            }
+          ]
+        },
+        {
+          "name": "Yiva",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Cadmium",
+              "quantity_tons": 317605
+            },
+            {
+              "element": "Bromine",
+              "quantity_tons": 759897
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 348194
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Qozato",
+      "type": "Ocean World",
+      "distance_from_star_AU": 48.11,
+      "gravity": 1.01,
+      "atmosphere": [
+        "Carbon Dioxide"
+      ],
+      "trade_elements": [
+        "Rubidium",
+        "Oxygen",
+        "Chlorine",
+        "Bismuth",
+        "Titanium",
+        "Fluorine",
+        "Radon",
+        "Hydrogen",
+        "Silver",
+        "Radium",
+        "Promethium",
+        "Technetium",
+        "Neptunium",
+        "Hafnium",
+        "Lutetium",
+        "Cobalt",
+        "Potassium",
+        "Beryllium",
+        "Gallium",
+        "Arsenic",
+        "Uranium",
+        "Plutonium",
+        "Argon",
+        "Calcium",
+        "Tin",
+        "Erbium"
+      ],
+      "moons": [
+        {
+          "name": "Wiga",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Vanadium",
+              "quantity_tons": 257447
+            },
+            {
+              "element": "Neodymium",
+              "quantity_tons": 16486
+            },
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 529384
+            }
+          ]
+        },
+        {
+          "name": "Saju",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Mercury",
+              "quantity_tons": 74711
+            },
+            {
+              "element": "Dysprosium",
+              "quantity_tons": 334310
+            },
+            {
+              "element": "Neon",
+              "quantity_tons": 796159
+            }
+          ]
+        },
+        {
+          "name": "Veno",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Iridium",
+              "quantity_tons": 484609
+            },
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 539860
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 14163
+            }
+          ]
+        },
+        {
+          "name": "Xazo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hydrogen",
+              "quantity_tons": 602012
+            },
+            {
+              "element": "Aluminum",
+              "quantity_tons": 498569
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 858140
+            }
+          ]
+        },
+        {
+          "name": "Navi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Promethium",
+              "quantity_tons": 829371
+            },
+            {
+              "element": "Thallium",
+              "quantity_tons": 415703
+            },
+            {
+              "element": "Neptunium",
+              "quantity_tons": 511116
+            }
+          ]
+        },
+        {
+          "name": "Joke",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Antimony",
+              "quantity_tons": 135530
+            },
+            {
+              "element": "Copper",
+              "quantity_tons": 718331
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 286031
+            }
+          ]
+        },
+        {
+          "name": "Poto",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Europium",
+              "quantity_tons": 37557
+            },
+            {
+              "element": "Gold",
+              "quantity_tons": 370951
+            },
+            {
+              "element": "Cesium",
+              "quantity_tons": 90732
+            }
+          ]
+        },
+        {
+          "name": "Qeji",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Mercury",
+              "quantity_tons": 794055
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 717120
+            },
+            {
+              "element": "Cesium",
+              "quantity_tons": 65461
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wifuxi",
+      "type": "Gas Giant",
+      "distance_from_star_AU": 28.52,
+      "gravity": 1.84,
+      "atmosphere": [
+        "Sulfur Dioxide"
+      ],
+      "trade_elements": [
+        "Potassium",
+        "Nitrogen",
+        "Lithium",
+        "Scandium",
+        "Magnesium",
+        "Protactinium",
+        "Lutetium",
+        "Gallium",
+        "Erbium",
+        "Arsenic",
+        "Promethium",
+        "Helium",
+        "Selenium",
+        "Phosphorus",
+        "Indium",
+        "Antimony",
+        "Europium",
+        "Argon",
+        "Rubidium",
+        "Astatine",
+        "Bromine",
+        "Technetium",
+        "Palladium",
+        "Radon",
+        "Tellurium",
+        "Plutonium",
+        "Iron"
+      ],
+      "moons": [
+        {
+          "name": "Qico",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Calcium",
+              "quantity_tons": 50215
+            },
+            {
+              "element": "Hydrogen",
+              "quantity_tons": 995826
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 724031
+            }
+          ]
+        },
+        {
+          "name": "Raye",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Gadolinium",
+              "quantity_tons": 710852
+            },
+            {
+              "element": "Beryllium",
+              "quantity_tons": 250063
+            },
+            {
+              "element": "Phosphorus",
+              "quantity_tons": 259355
+            }
+          ]
+        },
+        {
+          "name": "Pucu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Plutonium",
+              "quantity_tons": 442237
+            },
+            {
+              "element": "Argon",
+              "quantity_tons": 127163
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 553773
+            }
+          ]
+        },
+        {
+          "name": "Fefa",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Radon",
+              "quantity_tons": 843956
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 32840
+            },
+            {
+              "element": "Terbium",
+              "quantity_tons": 437942
+            }
+          ]
+        },
+        {
+          "name": "Wone",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cerium",
+              "quantity_tons": 627692
+            },
+            {
+              "element": "Chlorine",
+              "quantity_tons": 953662
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 402674
+            }
+          ]
+        },
+        {
+          "name": "Tifu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Radium",
+              "quantity_tons": 614928
+            },
+            {
+              "element": "Selenium",
+              "quantity_tons": 355717
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 922461
+            }
+          ]
+        },
+        {
+          "name": "Miva",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hafnium",
+              "quantity_tons": 301788
+            },
+            {
+              "element": "Neon",
+              "quantity_tons": 276083
+            },
+            {
+              "element": "Silicon",
+              "quantity_tons": 555615
+            }
+          ]
+        },
+        {
+          "name": "Yaze",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Terbium",
+              "quantity_tons": 409797
+            },
+            {
+              "element": "Calcium",
+              "quantity_tons": 282265
+            },
+            {
+              "element": "Erbium",
+              "quantity_tons": 862254
+            }
+          ]
+        },
+        {
+          "name": "Suro",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Antimony",
+              "quantity_tons": 417495
+            },
+            {
+              "element": "Technetium",
+              "quantity_tons": 968069
+            },
+            {
+              "element": "Tin",
+              "quantity_tons": 834341
+            }
+          ]
+        },
+        {
+          "name": "Qeno",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Antimony",
+              "quantity_tons": 442115
+            },
+            {
+              "element": "Copper",
+              "quantity_tons": 707972
+            },
+            {
+              "element": "Hydrogen",
+              "quantity_tons": 960167
+            }
+          ]
+        },
+        {
+          "name": "Karo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Neodymium",
+              "quantity_tons": 903586
+            },
+            {
+              "element": "Beryllium",
+              "quantity_tons": 440912
+            },
+            {
+              "element": "Oxygen",
+              "quantity_tons": 377042
+            }
+          ]
+        },
+        {
+          "name": "Raho",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Platinum",
+              "quantity_tons": 849262
+            },
+            {
+              "element": "Titanium",
+              "quantity_tons": 366593
+            },
+            {
+              "element": "Francium",
+              "quantity_tons": 227909
+            }
+          ]
+        },
+        {
+          "name": "Sigu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Gallium",
+              "quantity_tons": 149534
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 218311
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 650136
+            }
+          ]
+        },
+        {
+          "name": "Hipu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Helium",
+              "quantity_tons": 548739
+            },
+            {
+              "element": "Cobalt",
+              "quantity_tons": 523637
+            },
+            {
+              "element": "Krypton",
+              "quantity_tons": 335752
+            }
+          ]
+        },
+        {
+          "name": "Vemi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Oxygen",
+              "quantity_tons": 442268
+            },
+            {
+              "element": "Scandium",
+              "quantity_tons": 978704
+            },
+            {
+              "element": "Francium",
+              "quantity_tons": 477193
+            }
+          ]
+        },
+        {
+          "name": "Tite",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Tellurium",
+              "quantity_tons": 45161
+            },
+            {
+              "element": "Neodymium",
+              "quantity_tons": 117548
+            },
+            {
+              "element": "Carbon",
+              "quantity_tons": 488602
+            }
+          ]
+        },
+        {
+          "name": "Feru",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Silver",
+              "quantity_tons": 118558
+            },
+            {
+              "element": "Oxygen",
+              "quantity_tons": 94017
+            },
+            {
+              "element": "Thallium",
+              "quantity_tons": 668002
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Suciqa",
+      "type": "Rocky",
+      "distance_from_star_AU": 31.19,
+      "gravity": 1.73,
+      "atmosphere": [
+        "Carbon Dioxide",
+        "Hydrogen",
+        "Ammonia"
+      ],
+      "trade_elements": [
+        "Europium",
+        "Actinium",
+        "Thallium",
+        "Hafnium",
+        "Vanadium",
+        "Bismuth",
+        "Cadmium",
+        "Bromine",
+        "Uranium",
+        "Thulium",
+        "Arsenic",
+        "Manganese",
+        "Terbium",
+        "Gold",
+        "Promethium",
+        "Lanthanum",
+        "Mercury",
+        "Neon",
+        "Iodine",
+        "Helium",
+        "Copper"
+      ],
+      "moons": [
+        {
+          "name": "Voke",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Gallium",
+              "quantity_tons": 482940
+            },
+            {
+              "element": "Carbon",
+              "quantity_tons": 622987
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 85483
+            }
+          ]
+        },
+        {
+          "name": "Revi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 651478
+            },
+            {
+              "element": "Dysprosium",
+              "quantity_tons": 963367
+            },
+            {
+              "element": "Magnesium",
+              "quantity_tons": 355451
+            }
+          ]
+        },
+        {
+          "name": "Xoxu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Rhenium",
+              "quantity_tons": 724751
+            },
+            {
+              "element": "Sodium",
+              "quantity_tons": 160336
+            },
+            {
+              "element": "Silver",
+              "quantity_tons": 719676
+            }
+          ]
+        },
+        {
+          "name": "Wilo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 568709
+            },
+            {
+              "element": "Lutetium",
+              "quantity_tons": 182365
+            },
+            {
+              "element": "Titanium",
+              "quantity_tons": 65429
+            }
+          ]
+        },
+        {
+          "name": "Baji",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Lanthanum",
+              "quantity_tons": 517499
+            },
+            {
+              "element": "Uranium",
+              "quantity_tons": 332446
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 679156
+            }
+          ]
+        },
+        {
+          "name": "Dabu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Helium",
+              "quantity_tons": 292729
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 492114
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 703736
+            }
+          ]
+        },
+        {
+          "name": "Qihi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Zinc",
+              "quantity_tons": 534734
+            },
+            {
+              "element": "Bismuth",
+              "quantity_tons": 702011
+            },
+            {
+              "element": "Xenon",
+              "quantity_tons": 25949
+            }
+          ]
+        },
+        {
+          "name": "Reze",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Silver",
+              "quantity_tons": 957542
+            },
+            {
+              "element": "Chromium",
+              "quantity_tons": 324304
+            },
+            {
+              "element": "Samarium",
+              "quantity_tons": 942959
+            }
+          ]
+        },
+        {
+          "name": "Xoge",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 965538
+            },
+            {
+              "element": "Chlorine",
+              "quantity_tons": 739852
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 745345
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ranixo",
+      "type": "Gas Giant",
+      "distance_from_star_AU": 17.49,
+      "gravity": 1.88,
+      "atmosphere": [
+        "Carbon Dioxide",
+        "Argon",
+        "Neon"
+      ],
+      "trade_elements": [
+        "Lithium",
+        "Niobium",
+        "Calcium",
+        "Holmium",
+        "Ytterbium",
+        "Francium",
+        "Aluminum",
+        "Thorium",
+        "Magnesium",
+        "Tin",
+        "Sulfur",
+        "Hydrogen",
+        "Cesium",
+        "Cadmium",
+        "Radium",
+        "Samarium",
+        "Lead",
+        "Zirconium",
+        "Lutetium",
+        "Chromium",
+        "Thulium",
+        "Xenon",
+        "Fluorine",
+        "Iridium",
+        "Carbon",
+        "Rubidium",
+        "Plutonium",
+        "Iodine",
+        "Silicon",
+        "Beryllium",
+        "Tungsten"
+      ],
+      "moons": [
+        {
+          "name": "Howe",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Molybdenum",
+              "quantity_tons": 951608
+            },
+            {
+              "element": "Europium",
+              "quantity_tons": 925936
+            },
+            {
+              "element": "Sulfur",
+              "quantity_tons": 828369
+            }
+          ]
+        },
+        {
+          "name": "Migi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Radium",
+              "quantity_tons": 81841
+            },
+            {
+              "element": "Neodymium",
+              "quantity_tons": 331515
+            },
+            {
+              "element": "Astatine",
+              "quantity_tons": 784906
+            }
+          ]
+        },
+        {
+          "name": "Jege",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Carbon",
+              "quantity_tons": 282290
+            },
+            {
+              "element": "Praseodymium",
+              "quantity_tons": 497709
+            },
+            {
+              "element": "Xenon",
+              "quantity_tons": 694198
+            }
+          ]
+        },
+        {
+          "name": "Raki",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 686647
+            },
+            {
+              "element": "Osmium",
+              "quantity_tons": 96037
+            },
+            {
+              "element": "Technetium",
+              "quantity_tons": 880292
+            }
+          ]
+        },
+        {
+          "name": "Feca",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Oxygen",
+              "quantity_tons": 126841
+            },
+            {
+              "element": "Iron",
+              "quantity_tons": 103250
+            },
+            {
+              "element": "Calcium",
+              "quantity_tons": 652189
+            }
+          ]
+        },
+        {
+          "name": "Tifi",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Boron",
+              "quantity_tons": 357578
+            },
+            {
+              "element": "Cobalt",
+              "quantity_tons": 641595
+            },
+            {
+              "element": "Americium",
+              "quantity_tons": 941053
+            }
+          ]
+        },
+        {
+          "name": "Wuso",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Protactinium",
+              "quantity_tons": 187182
+            },
+            {
+              "element": "Tellurium",
+              "quantity_tons": 151794
+            },
+            {
+              "element": "Silver",
+              "quantity_tons": 105072
+            }
+          ]
+        },
+        {
+          "name": "Wuvi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 80680
+            },
+            {
+              "element": "Barium",
+              "quantity_tons": 89908
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 551184
+            }
+          ]
+        },
+        {
+          "name": "Dubu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Boron",
+              "quantity_tons": 119150
+            },
+            {
+              "element": "Barium",
+              "quantity_tons": 664773
+            },
+            {
+              "element": "Lead",
+              "quantity_tons": 814801
+            }
+          ]
+        },
+        {
+          "name": "Bimi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Tantalum",
+              "quantity_tons": 674640
+            },
+            {
+              "element": "Technetium",
+              "quantity_tons": 412082
+            },
+            {
+              "element": "Francium",
+              "quantity_tons": 3378
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yimiwe",
+      "type": "Habitable",
+      "distance_from_star_AU": 13.0,
+      "gravity": 0.73,
+      "atmosphere": [
+        "Nitrogen",
+        "Carbon Dioxide",
+        "Methane",
+        "Ammonia"
+      ],
+      "trade_elements": [
+        "Gallium",
+        "Praseodymium",
+        "Ruthenium",
+        "Fluorine",
+        "Gadolinium",
+        "Astatine",
+        "Cesium",
+        "Chromium",
+        "Rhodium",
+        "Thulium",
+        "Krypton",
+        "Erbium",
+        "Phosphorus",
+        "Promethium",
+        "Barium",
+        "Yttrium",
+        "Francium",
+        "Iron",
+        "Antimony",
+        "Palladium",
+        "Potassium",
+        "Hafnium",
+        "Protactinium",
+        "Sulfur",
+        "Germanium",
+        "Mercury",
+        "Arsenic",
+        "Indium",
+        "Argon",
+        "Rubidium",
+        "Zinc",
+        "Lanthanum",
+        "Tellurium",
+        "Vanadium",
+        "Platinum",
+        "Xenon",
+        "Hydrogen",
+        "Chlorine",
+        "Tin",
+        "Bismuth"
+      ],
+      "moons": [
+        {
+          "name": "Medi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 980157
+            },
+            {
+              "element": "Molybdenum",
+              "quantity_tons": 675098
+            },
+            {
+              "element": "Tellurium",
+              "quantity_tons": 427220
+            }
+          ]
+        },
+        {
+          "name": "Vusu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Yttrium",
+              "quantity_tons": 341293
+            },
+            {
+              "element": "Iridium",
+              "quantity_tons": 958678
+            },
+            {
+              "element": "Boron",
+              "quantity_tons": 552679
+            }
+          ]
+        },
+        {
+          "name": "Suma",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Neon",
+              "quantity_tons": 9456
+            },
+            {
+              "element": "Terbium",
+              "quantity_tons": 539269
+            },
+            {
+              "element": "Polonium",
+              "quantity_tons": 683549
+            }
+          ]
+        },
+        {
+          "name": "Suzi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Samarium",
+              "quantity_tons": 411771
+            },
+            {
+              "element": "Erbium",
+              "quantity_tons": 299044
+            },
+            {
+              "element": "Chromium",
+              "quantity_tons": 831433
+            }
+          ]
+        },
+        {
+          "name": "Yive",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Zinc",
+              "quantity_tons": 585479
+            },
+            {
+              "element": "Lanthanum",
+              "quantity_tons": 539434
+            },
+            {
+              "element": "Ruthenium",
+              "quantity_tons": 683481
+            }
+          ]
+        },
+        {
+          "name": "Daqu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cadmium",
+              "quantity_tons": 140846
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 215851
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 504258
+            }
+          ]
+        },
+        {
+          "name": "Dege",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Bismuth",
+              "quantity_tons": 340229
+            },
+            {
+              "element": "Tin",
+              "quantity_tons": 713106
+            },
+            {
+              "element": "Scandium",
+              "quantity_tons": 770354
+            }
+          ]
+        },
+        {
+          "name": "Qago",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Fluorine",
+              "quantity_tons": 367084
+            },
+            {
+              "element": "Silicon",
+              "quantity_tons": 763368
+            },
+            {
+              "element": "Lanthanum",
+              "quantity_tons": 844655
+            }
+          ]
+        },
+        {
+          "name": "Fexe",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Fluorine",
+              "quantity_tons": 844099
+            },
+            {
+              "element": "Lutetium",
+              "quantity_tons": 202905
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 551721
+            }
+          ]
+        },
+        {
+          "name": "Tozu",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Arsenic",
+              "quantity_tons": 995417
+            },
+            {
+              "element": "Lead",
+              "quantity_tons": 273438
+            },
+            {
+              "element": "Holmium",
+              "quantity_tons": 37766
+            }
+          ]
+        },
+        {
+          "name": "Koli",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cerium",
+              "quantity_tons": 953330
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 585532
+            },
+            {
+              "element": "Phosphorus",
+              "quantity_tons": 143980
+            }
+          ]
+        },
+        {
+          "name": "Hucu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Carbon",
+              "quantity_tons": 335972
+            },
+            {
+              "element": "Uranium",
+              "quantity_tons": 168154
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 228055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Liviku",
+      "type": "Volcanic",
+      "distance_from_star_AU": 28.36,
+      "gravity": 2.76,
+      "atmosphere": [
+        "Helium",
+        "Ammonia"
+      ],
+      "trade_elements": [
+        "Plutonium",
+        "Molybdenum",
+        "Radium",
+        "Indium",
+        "Yttrium",
+        "Promethium",
+        "Fluorine",
+        "Strontium",
+        "Neodymium",
+        "Silver",
+        "Beryllium",
+        "Neptunium",
+        "Cadmium",
+        "Astatine",
+        "Manganese",
+        "Sodium",
+        "Arsenic",
+        "Palladium",
+        "Silicon",
+        "Krypton",
+        "Erbium",
+        "Lanthanum",
+        "Polonium",
+        "Hafnium",
+        "Selenium",
+        "Xenon",
+        "Cesium",
+        "Lead",
+        "Nitrogen",
+        "Praseodymium",
+        "Rhodium"
+      ],
+      "moons": [
+        {
+          "name": "Luja",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cerium",
+              "quantity_tons": 876838
+            },
+            {
+              "element": "Magnesium",
+              "quantity_tons": 875878
+            },
+            {
+              "element": "Samarium",
+              "quantity_tons": 165017
+            }
+          ]
+        },
+        {
+          "name": "Mobi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Boron",
+              "quantity_tons": 735584
+            },
+            {
+              "element": "Copper",
+              "quantity_tons": 775902
+            },
+            {
+              "element": "Tantalum",
+              "quantity_tons": 498487
+            }
+          ]
+        },
+        {
+          "name": "Vixa",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Dysprosium",
+              "quantity_tons": 927858
+            },
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 906919
+            },
+            {
+              "element": "Sodium",
+              "quantity_tons": 657236
+            }
+          ]
+        },
+        {
+          "name": "Zoje",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Carbon",
+              "quantity_tons": 640765
+            },
+            {
+              "element": "Mercury",
+              "quantity_tons": 239739
+            },
+            {
+              "element": "Sodium",
+              "quantity_tons": 963872
+            }
+          ]
+        },
+        {
+          "name": "Tezo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Strontium",
+              "quantity_tons": 614418
+            },
+            {
+              "element": "Calcium",
+              "quantity_tons": 871045
+            },
+            {
+              "element": "Nitrogen",
+              "quantity_tons": 718007
+            }
+          ]
+        },
+        {
+          "name": "Wolu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Uranium",
+              "quantity_tons": 270707
+            },
+            {
+              "element": "Krypton",
+              "quantity_tons": 108186
+            },
+            {
+              "element": "Astatine",
+              "quantity_tons": 286565
+            }
+          ]
+        },
+        {
+          "name": "Niti",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hydrogen",
+              "quantity_tons": 990734
+            },
+            {
+              "element": "Palladium",
+              "quantity_tons": 624423
+            },
+            {
+              "element": "Tantalum",
+              "quantity_tons": 880571
+            }
+          ]
+        },
+        {
+          "name": "Puze",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Francium",
+              "quantity_tons": 324997
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 981544
+            },
+            {
+              "element": "Calcium",
+              "quantity_tons": 879449
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xakobu",
+      "type": "Habitable",
+      "distance_from_star_AU": 49.45,
+      "gravity": 0.17,
+      "atmosphere": [
+        "Sulfur Dioxide",
+        "Helium",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "trade_elements": [
+        "Boron",
+        "Thorium",
+        "Iron",
+        "Arsenic",
+        "Gadolinium",
+        "Chromium",
+        "Tantalum",
+        "Molybdenum",
+        "Mercury",
+        "Sulfur",
+        "Scandium",
+        "Beryllium",
+        "Europium",
+        "Silver",
+        "Samarium",
+        "Dysprosium",
+        "Antimony",
+        "Lanthanum",
+        "Vanadium",
+        "Radon",
+        "Hafnium",
+        "Tungsten",
+        "Lead",
+        "Zinc",
+        "Strontium",
+        "Palladium",
+        "Magnesium",
+        "Plutonium",
+        "Thallium",
+        "Selenium",
+        "Yttrium",
+        "Thulium",
+        "Rubidium",
+        "Gold",
+        "Aluminum",
+        "Sodium",
+        "Calcium",
+        "Hydrogen",
+        "Ytterbium",
+        "Tellurium"
+      ],
+      "moons": [
+        {
+          "name": "Viza",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Palladium",
+              "quantity_tons": 737433
+            },
+            {
+              "element": "Rubidium",
+              "quantity_tons": 552802
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 25344
+            }
+          ]
+        },
+        {
+          "name": "Dahu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cadmium",
+              "quantity_tons": 476759
+            },
+            {
+              "element": "Gallium",
+              "quantity_tons": 566208
+            },
+            {
+              "element": "Osmium",
+              "quantity_tons": 372967
+            }
+          ]
+        },
+        {
+          "name": "Lose",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Europium",
+              "quantity_tons": 641127
+            },
+            {
+              "element": "Argon",
+              "quantity_tons": 403537
+            },
+            {
+              "element": "Niobium",
+              "quantity_tons": 573697
+            }
+          ]
+        },
+        {
+          "name": "Jemu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Tantalum",
+              "quantity_tons": 733701
+            },
+            {
+              "element": "Selenium",
+              "quantity_tons": 274267
+            },
+            {
+              "element": "Lanthanum",
+              "quantity_tons": 190677
+            }
+          ]
+        },
+        {
+          "name": "Zeku",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Indium",
+              "quantity_tons": 260551
+            },
+            {
+              "element": "Aluminum",
+              "quantity_tons": 738004
+            },
+            {
+              "element": "Scandium",
+              "quantity_tons": 920382
+            }
+          ]
+        },
+        {
+          "name": "Helu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Ytterbium",
+              "quantity_tons": 410284
+            },
+            {
+              "element": "Sulfur",
+              "quantity_tons": 532297
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 91790
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galiye",
+      "type": "Desert",
+      "distance_from_star_AU": 4.59,
+      "gravity": 1.95,
+      "atmosphere": [
+        "Hydrogen"
+      ],
+      "trade_elements": [
+        "Platinum",
+        "Gallium",
+        "Antimony",
+        "Phosphorus",
+        "Tellurium",
+        "Arsenic",
+        "Rhodium",
+        "Protactinium",
+        "Xenon",
+        "Praseodymium",
+        "Nickel",
+        "Radon",
+        "Neptunium",
+        "Zirconium",
+        "Hafnium",
+        "Selenium",
+        "Zinc",
+        "Chlorine",
+        "Bismuth",
+        "Ruthenium",
+        "Neon",
+        "Molybdenum",
+        "Rubidium",
+        "Vanadium",
+        "Uranium",
+        "Plutonium",
+        "Thallium",
+        "Argon",
+        "Barium",
+        "Bromine",
+        "Magnesium",
+        "Promethium",
+        "Astatine",
+        "Potassium",
+        "Sulfur",
+        "Mercury",
+        "Holmium",
+        "Helium",
+        "Tin",
+        "Cadmium"
+      ],
+      "moons": [
+        {
+          "name": "Vila",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Nickel",
+              "quantity_tons": 727389
+            },
+            {
+              "element": "Cobalt",
+              "quantity_tons": 919935
+            },
+            {
+              "element": "Manganese",
+              "quantity_tons": 990017
+            }
+          ]
+        },
+        {
+          "name": "Peba",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Gold",
+              "quantity_tons": 217238
+            },
+            {
+              "element": "Helium",
+              "quantity_tons": 163800
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 515401
+            }
+          ]
+        },
+        {
+          "name": "Goye",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Thorium",
+              "quantity_tons": 754064
+            },
+            {
+              "element": "Cesium",
+              "quantity_tons": 648664
+            },
+            {
+              "element": "Tellurium",
+              "quantity_tons": 574600
+            }
+          ]
+        },
+        {
+          "name": "Jayi",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Germanium",
+              "quantity_tons": 920826
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 691543
+            },
+            {
+              "element": "Cobalt",
+              "quantity_tons": 98285
+            }
+          ]
+        },
+        {
+          "name": "Vogo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Phosphorus",
+              "quantity_tons": 415147
+            },
+            {
+              "element": "Manganese",
+              "quantity_tons": 153124
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 837317
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zosona",
+      "type": "Volcanic",
+      "distance_from_star_AU": 6.42,
+      "gravity": 0.4,
+      "atmosphere": [
+        "Ammonia"
+      ],
+      "trade_elements": [
+        "Europium",
+        "Arsenic",
+        "Helium",
+        "Dysprosium",
+        "Oxygen",
+        "Argon",
+        "Neodymium",
+        "Osmium",
+        "Nickel",
+        "Lutetium",
+        "Indium",
+        "Neptunium",
+        "Tungsten",
+        "Nitrogen",
+        "Thorium",
+        "Boron",
+        "Rhodium",
+        "Gold",
+        "Americium",
+        "Terbium",
+        "Phosphorus",
+        "Cadmium",
+        "Mercury",
+        "Aluminum",
+        "Thulium",
+        "Iron",
+        "Vanadium",
+        "Chlorine",
+        "Cobalt",
+        "Palladium",
+        "Tellurium",
+        "Sulfur",
+        "Lead"
+      ],
+      "moons": [
+        {
+          "name": "Mede",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Nickel",
+              "quantity_tons": 273720
+            },
+            {
+              "element": "Magnesium",
+              "quantity_tons": 863749
+            },
+            {
+              "element": "Manganese",
+              "quantity_tons": 248092
+            }
+          ]
+        },
+        {
+          "name": "Xamu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Hafnium",
+              "quantity_tons": 760539
+            },
+            {
+              "element": "Zirconium",
+              "quantity_tons": 51126
+            },
+            {
+              "element": "Dysprosium",
+              "quantity_tons": 235869
+            }
+          ]
+        },
+        {
+          "name": "Sonu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Nickel",
+              "quantity_tons": 900907
+            },
+            {
+              "element": "Helium",
+              "quantity_tons": 126901
+            },
+            {
+              "element": "Lutetium",
+              "quantity_tons": 12304
+            }
+          ]
+        },
+        {
+          "name": "Vixu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Erbium",
+              "quantity_tons": 898373
+            },
+            {
+              "element": "Copper",
+              "quantity_tons": 686373
+            },
+            {
+              "element": "Antimony",
+              "quantity_tons": 985873
+            }
+          ]
+        },
+        {
+          "name": "Qaqu",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Scandium",
+              "quantity_tons": 826995
+            },
+            {
+              "element": "Aluminum",
+              "quantity_tons": 793580
+            },
+            {
+              "element": "Bismuth",
+              "quantity_tons": 237362
+            }
+          ]
+        },
+        {
+          "name": "Zapa",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Silver",
+              "quantity_tons": 586582
+            },
+            {
+              "element": "Gold",
+              "quantity_tons": 502689
+            },
+            {
+              "element": "Copper",
+              "quantity_tons": 690661
+            }
+          ]
+        },
+        {
+          "name": "Jano",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Thallium",
+              "quantity_tons": 233042
+            },
+            {
+              "element": "Francium",
+              "quantity_tons": 156567
+            },
+            {
+              "element": "Samarium",
+              "quantity_tons": 874413
+            }
+          ]
+        },
+        {
+          "name": "Seve",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Arsenic",
+              "quantity_tons": 876711
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 643500
+            },
+            {
+              "element": "Protactinium",
+              "quantity_tons": 41541
+            }
+          ]
+        },
+        {
+          "name": "Cubi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Europium",
+              "quantity_tons": 72222
+            },
+            {
+              "element": "Mercury",
+              "quantity_tons": 783508
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 515525
+            }
+          ]
+        },
+        {
+          "name": "Mita",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Xenon",
+              "quantity_tons": 135085
+            },
+            {
+              "element": "Antimony",
+              "quantity_tons": 605646
+            },
+            {
+              "element": "Yttrium",
+              "quantity_tons": 34019
+            }
+          ]
+        },
+        {
+          "name": "Qiqo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cobalt",
+              "quantity_tons": 495337
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 386117
+            },
+            {
+              "element": "Radon",
+              "quantity_tons": 743836
+            }
+          ]
+        },
+        {
+          "name": "Woqi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Antimony",
+              "quantity_tons": 4037
+            },
+            {
+              "element": "Chromium",
+              "quantity_tons": 953056
+            },
+            {
+              "element": "Neodymium",
+              "quantity_tons": 167748
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kedudu",
+      "type": "Gas Giant",
+      "distance_from_star_AU": 15.81,
+      "gravity": 2.58,
+      "atmosphere": [
+        "Oxygen",
+        "Methane",
+        "Ammonia",
+        "Hydrogen"
+      ],
+      "trade_elements": [
+        "Protactinium",
+        "Radium",
+        "Potassium",
+        "Niobium",
+        "Cerium",
+        "Rubidium",
+        "Astatine",
+        "Zirconium",
+        "Europium",
+        "Oxygen",
+        "Promethium",
+        "Gold",
+        "Nitrogen",
+        "Aluminum",
+        "Bromine",
+        "Neptunium",
+        "Magnesium",
+        "Rhenium",
+        "Lanthanum",
+        "Lithium",
+        "Platinum",
+        "Xenon",
+        "Palladium",
+        "Hafnium"
+      ],
+      "moons": [
+        {
+          "name": "Sogi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Europium",
+              "quantity_tons": 329609
+            },
+            {
+              "element": "Polonium",
+              "quantity_tons": 147174
+            },
+            {
+              "element": "Zinc",
+              "quantity_tons": 196251
+            }
+          ]
+        },
+        {
+          "name": "Jipu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Carbon",
+              "quantity_tons": 340084
+            },
+            {
+              "element": "Bromine",
+              "quantity_tons": 580622
+            },
+            {
+              "element": "Thorium",
+              "quantity_tons": 181252
+            }
+          ]
+        },
+        {
+          "name": "Guxe",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Zinc",
+              "quantity_tons": 263636
+            },
+            {
+              "element": "Chromium",
+              "quantity_tons": 144447
+            },
+            {
+              "element": "Argon",
+              "quantity_tons": 988817
+            }
+          ]
+        },
+        {
+          "name": "Yiye",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Iodine",
+              "quantity_tons": 682462
+            },
+            {
+              "element": "Lithium",
+              "quantity_tons": 183593
+            },
+            {
+              "element": "Nitrogen",
+              "quantity_tons": 614903
+            }
+          ]
+        },
+        {
+          "name": "Nuti",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Lead",
+              "quantity_tons": 382154
+            },
+            {
+              "element": "Europium",
+              "quantity_tons": 944604
+            },
+            {
+              "element": "Erbium",
+              "quantity_tons": 628602
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bekofe",
+      "type": "Gas Giant",
+      "distance_from_star_AU": 19.86,
+      "gravity": 0.56,
+      "atmosphere": [
+        "Hydrogen",
+        "Methane",
+        "Helium"
+      ],
+      "trade_elements": [
+        "Polonium",
+        "Mercury",
+        "Holmium",
+        "Americium",
+        "Germanium",
+        "Samarium",
+        "Tin",
+        "Indium",
+        "Helium",
+        "Praseodymium",
+        "Hafnium",
+        "Iron",
+        "Osmium",
+        "Cadmium",
+        "Carbon",
+        "Palladium",
+        "Protactinium",
+        "Iridium",
+        "Rhenium",
+        "Arsenic",
+        "Cobalt",
+        "Tungsten",
+        "Astatine",
+        "Lithium",
+        "Hydrogen",
+        "Lead",
+        "Sulfur",
+        "Tellurium",
+        "Lanthanum"
+      ],
+      "moons": [
+        {
+          "name": "Mase",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Manganese",
+              "quantity_tons": 791521
+            },
+            {
+              "element": "Erbium",
+              "quantity_tons": 105295
+            },
+            {
+              "element": "Plutonium",
+              "quantity_tons": 684419
+            }
+          ]
+        },
+        {
+          "name": "Giye",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Uranium",
+              "quantity_tons": 945252
+            },
+            {
+              "element": "Astatine",
+              "quantity_tons": 773707
+            },
+            {
+              "element": "Zirconium",
+              "quantity_tons": 25100
+            }
+          ]
+        },
+        {
+          "name": "Hewe",
+          "is_port": true,
+          "resources": [
+            {
+              "element": "Uranium",
+              "quantity_tons": 28317
+            },
+            {
+              "element": "Fluorine",
+              "quantity_tons": 156717
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 838659
+            }
+          ]
+        },
+        {
+          "name": "Muka",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Germanium",
+              "quantity_tons": 403569
+            },
+            {
+              "element": "Lead",
+              "quantity_tons": 626967
+            },
+            {
+              "element": "Thulium",
+              "quantity_tons": 491930
+            }
+          ]
+        },
+        {
+          "name": "Yizi",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Tin",
+              "quantity_tons": 746845
+            },
+            {
+              "element": "Molybdenum",
+              "quantity_tons": 127991
+            },
+            {
+              "element": "Bromine",
+              "quantity_tons": 799947
+            }
+          ]
+        },
+        {
+          "name": "Babe",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Neodymium",
+              "quantity_tons": 711827
+            },
+            {
+              "element": "Radon",
+              "quantity_tons": 34979
+            },
+            {
+              "element": "Bromine",
+              "quantity_tons": 844597
+            }
+          ]
+        },
+        {
+          "name": "Fama",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Boron",
+              "quantity_tons": 673827
+            },
+            {
+              "element": "Gold",
+              "quantity_tons": 426748
+            },
+            {
+              "element": "Selenium",
+              "quantity_tons": 211150
+            }
+          ]
+        },
+        {
+          "name": "Zobe",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Cobalt",
+              "quantity_tons": 920852
+            },
+            {
+              "element": "Zinc",
+              "quantity_tons": 300934
+            },
+            {
+              "element": "Potassium",
+              "quantity_tons": 413040
+            }
+          ]
+        },
+        {
+          "name": "Loxo",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Zinc",
+              "quantity_tons": 364995
+            },
+            {
+              "element": "Tungsten",
+              "quantity_tons": 871460
+            },
+            {
+              "element": "Phosphorus",
+              "quantity_tons": 967930
+            }
+          ]
+        },
+        {
+          "name": "Nehu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Fluorine",
+              "quantity_tons": 497186
+            },
+            {
+              "element": "Strontium",
+              "quantity_tons": 437948
+            },
+            {
+              "element": "Chlorine",
+              "quantity_tons": 420017
+            }
+          ]
+        },
+        {
+          "name": "Vasa",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Mercury",
+              "quantity_tons": 94771
+            },
+            {
+              "element": "Strontium",
+              "quantity_tons": 111836
+            },
+            {
+              "element": "Aluminum",
+              "quantity_tons": 181335
+            }
+          ]
+        },
+        {
+          "name": "Xinu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Thorium",
+              "quantity_tons": 770308
+            },
+            {
+              "element": "Tin",
+              "quantity_tons": 3557
+            },
+            {
+              "element": "Vanadium",
+              "quantity_tons": 52543
+            }
+          ]
+        },
+        {
+          "name": "Qasu",
+          "is_port": false,
+          "resources": [
+            {
+              "element": "Arsenic",
+              "quantity_tons": 911963
+            },
+            {
+              "element": "Samarium",
+              "quantity_tons": 959717
+            },
+            {
+              "element": "Niobium",
+              "quantity_tons": 562046
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

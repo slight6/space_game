@@ -1,0 +1,352 @@
+{
+  "base_prices": {
+    "iron": {
+      "base_value": 10,
+      "volatility": 0.2,
+      "category": "common_metal"
+    },
+    "titanium": {
+      "base_value": 45,
+      "volatility": 0.3,
+      "category": "rare_metal"
+    },
+    "rare_metals": {
+      "base_value": 120,
+      "volatility": 0.4,
+      "category": "precious"
+    },
+    "water": {
+      "base_value": 8,
+      "volatility": 0.15,
+      "category": "essential"
+    },
+    "fuel": {
+      "base_value": 15,
+      "volatility": 0.25,
+      "category": "essential"
+    },
+    "food": {
+      "base_value": 12,
+      "volatility": 0.2,
+      "category": "essential"
+    },
+    "oxygen": {
+      "base_value": 20,
+      "volatility": 0.18,
+      "category": "essential"
+    },
+    "electronics": {
+      "base_value": 85,
+      "volatility": 0.35,
+      "category": "manufactured"
+    },
+    "machinery": {
+      "base_value": 150,
+      "volatility": 0.3,
+      "category": "manufactured"
+    },
+    "weapons": {
+      "base_value": 200,
+      "volatility": 0.4,
+      "category": "military"
+    },
+    "torpedoes": {
+      "base_value": 75,
+      "volatility": 0.2,
+      "category": "military"
+    },
+    "luxury_goods": {
+      "base_value": 300,
+      "volatility": 0.5,
+      "category": "luxury"
+    }
+  },
+  "port_markets": {
+    "port_roca": {
+      "current_prices": {
+        "iron": 12,
+        "titanium": 41,
+        "water": 9,
+        "fuel": 18,
+        "food": 11,
+        "electronics": 92
+      },
+      "supply_demand": {
+        "iron": { "supply": "high", "demand": "low" },
+        "titanium": { "supply": "medium", "demand": "high" },
+        "water": { "supply": "low", "demand": "medium" },
+        "fuel": { "supply": "medium", "demand": "medium" },
+        "food": { "supply": "high", "demand": "low" },
+        "electronics": { "supply": "low", "demand": "high" }
+      },
+      "trade_volume": {
+        "iron": 145,
+        "titanium": 67,
+        "water": 89,
+        "fuel": 123,
+        "food": 156,
+        "electronics": 34
+      }
+    },
+    "port_semi": {
+      "current_prices": {
+        "iron": 8,
+        "titanium": 50,
+        "rare_metals": 135,
+        "water": 7,
+        "fuel": 14,
+        "machinery": 140
+      },
+      "supply_demand": {
+        "iron": { "supply": "low", "demand": "high" },
+        "titanium": { "supply": "medium", "demand": "medium" },
+        "rare_metals": { "supply": "high", "demand": "low" },
+        "water": { "supply": "high", "demand": "medium" },
+        "fuel": { "supply": "high", "demand": "low" },
+        "machinery": { "supply": "medium", "demand": "high" }
+      },
+      "trade_volume": {
+        "iron": 89,
+        "titanium": 112,
+        "rare_metals": 23,
+        "water": 167,
+        "fuel": 145,
+        "machinery": 45
+      }
+    },
+    "port_yiva": {
+      "current_prices": {
+        "iron": 11,
+        "water": 10,
+        "food": 15,
+        "luxury_goods": 280
+      },
+      "supply_demand": {
+        "iron": { "supply": "medium", "demand": "medium" },
+        "water": { "supply": "low", "demand": "high" },
+        "food": { "supply": "low", "demand": "high" },
+        "luxury_goods": { "supply": "high", "demand": "medium" }
+      },
+      "trade_volume": {
+        "iron": 67,
+        "water": 45,
+        "food": 78,
+        "luxury_goods": 12
+      }
+    },
+    "port_wiga": {
+      "current_prices": {
+        "iron": 9,
+        "titanium": 48,
+        "rare_metals": 115,
+        "fuel": 13,
+        "weapons": 220,
+        "torpedoes": 80
+      },
+      "supply_demand": {
+        "iron": { "supply": "medium", "demand": "medium" },
+        "titanium": { "supply": "low", "demand": "high" },
+        "rare_metals": { "supply": "medium", "demand": "medium" },
+        "fuel": { "supply": "high", "demand": "medium" },
+        "weapons": { "supply": "low", "demand": "high" },
+        "torpedoes": { "supply": "medium", "demand": "high" }
+      },
+      "trade_volume": {
+        "iron": 134,
+        "titanium": 89,
+        "rare_metals": 56,
+        "fuel": 198,
+        "weapons": 23,
+        "torpedoes": 67
+      }
+    },
+    "port_feru": {
+      "current_prices": {
+        "iron": 10,
+        "titanium": 44,
+        "water": 8,
+        "fuel": 16,
+        "food": 10,
+        "oxygen": 22,
+        "electronics": 78
+      },
+      "supply_demand": {
+        "iron": { "supply": "medium", "demand": "medium" },
+        "titanium": { "supply": "high", "demand": "low" },
+        "water": { "supply": "high", "demand": "medium" },
+        "fuel": { "supply": "medium", "demand": "medium" },
+        "food": { "supply": "high", "demand": "medium" },
+        "oxygen": { "supply": "medium", "demand": "high" },
+        "electronics": { "supply": "low", "demand": "high" }
+      },
+      "trade_volume": {
+        "iron": 123,
+        "titanium": 167,
+        "water": 189,
+        "fuel": 145,
+        "food": 178,
+        "oxygen": 89,
+        "electronics": 45
+      }
+    },
+    "port_xoge": {
+      "current_prices": {
+        "titanium": 52,
+        "rare_metals": 125,
+        "machinery": 160
+      },
+      "supply_demand": {
+        "titanium": { "supply": "high", "demand": "medium" },
+        "rare_metals": { "supply": "high", "demand": "low" },
+        "machinery": { "supply": "low", "demand": "high" }
+      },
+      "trade_volume": {
+        "titanium": 78,
+        "rare_metals": 34,
+        "machinery": 23
+      }
+    },
+    "port_tifi": {
+      "current_prices": {
+        "iron": 9,
+        "titanium": 43,
+        "rare_metals": 118,
+        "water": 7,
+        "fuel": 14,
+        "food": 11,
+        "oxygen": 19,
+        "electronics": 88,
+        "machinery": 145,
+        "weapons": 210,
+        "torpedoes": 72
+      },
+      "supply_demand": {
+        "iron": { "supply": "high", "demand": "medium" },
+        "titanium": { "supply": "medium", "demand": "high" },
+        "rare_metals": { "supply": "medium", "demand": "medium" },
+        "water": { "supply": "high", "demand": "low" },
+        "fuel": { "supply": "high", "demand": "medium" },
+        "food": { "supply": "medium", "demand": "medium" },
+        "oxygen": { "supply": "medium", "demand": "medium" },
+        "electronics": { "supply": "medium", "demand": "high" },
+        "machinery": { "supply": "low", "demand": "high" },
+        "weapons": { "supply": "medium", "demand": "high" },
+        "torpedoes": { "supply": "high", "demand": "medium" }
+      },
+      "trade_volume": {
+        "iron": 234,
+        "titanium": 189,
+        "rare_metals": 78,
+        "water": 267,
+        "fuel": 298,
+        "food": 234,
+        "oxygen": 156,
+        "electronics": 123,
+        "machinery": 89,
+        "weapons": 45,
+        "torpedoes": 112
+      }
+    },
+    "port_tozu": {
+      "current_prices": {
+        "iron": 8,
+        "titanium": 42,
+        "rare_metals": 110,
+        "water": 6,
+        "fuel": 12,
+        "food": 9,
+        "oxygen": 18,
+        "electronics": 82,
+        "machinery": 135,
+        "weapons": 195,
+        "torpedoes": 68,
+        "luxury_goods": 320
+      },
+      "supply_demand": {
+        "iron": { "supply": "high", "demand": "medium" },
+        "titanium": { "supply": "high", "demand": "medium" },
+        "rare_metals": { "supply": "medium", "demand": "medium" },
+        "water": { "supply": "high", "demand": "low" },
+        "fuel": { "supply": "high", "demand": "low" },
+        "food": { "supply": "high", "demand": "medium" },
+        "oxygen": { "supply": "high", "demand": "medium" },
+        "electronics": { "supply": "medium", "demand": "high" },
+        "machinery": { "supply": "medium", "demand": "high" },
+        "weapons": { "supply": "low", "demand": "high" },
+        "torpedoes": { "supply": "medium", "demand": "high" },
+        "luxury_goods": { "supply": "low", "demand": "high" }
+      },
+      "trade_volume": {
+        "iron": 345,
+        "titanium": 278,
+        "rare_metals": 134,
+        "water": 389,
+        "fuel": 456,
+        "food": 367,
+        "oxygen": 234,
+        "electronics": 178,
+        "machinery": 145,
+        "weapons": 67,
+        "torpedoes": 156,
+        "luxury_goods": 23
+      }
+    }
+  },
+  "trading_rules": {
+    "transaction_fees": {
+      "base_fee": 5,
+      "percentage": 0.02
+    },
+    "bulk_discounts": {
+      "quantity_10": 0.02,
+      "quantity_25": 0.05,
+      "quantity_50": 0.08,
+      "quantity_100": 0.12
+    },
+    "faction_bonuses": {
+      "traders_guild": 0.1,
+      "miners_union": 0.05,
+      "patrol_corps": 0.03,
+      "pirates": -0.05
+    },
+    "karma_effects": {
+      "high_karma_bonus": 0.05,
+      "low_karma_penalty": 0.1
+    },
+    "market_dynamics": {
+      "price_update_frequency": "every_turn",
+      "volatility_events": true,
+      "supply_chain_disruptions": true
+    }
+  },
+  "trade_routes": [
+    {
+      "name": "Iron Run",
+      "ports": ["port_semi", "port_roca"],
+      "primary_commodity": "iron",
+      "profit_margin": "medium",
+      "difficulty": "easy"
+    },
+    {
+      "name": "Titanium Circuit",
+      "ports": ["port_xoge", "port_wiga", "port_tifi"],
+      "primary_commodity": "titanium",
+      "profit_margin": "high",
+      "difficulty": "medium"
+    },
+    {
+      "name": "Luxury Express",
+      "ports": ["port_tozu", "port_yiva"],
+      "primary_commodity": "luxury_goods",
+      "profit_margin": "very_high",
+      "difficulty": "hard"
+    },
+    {
+      "name": "Supply Chain",
+      "ports": ["port_feru", "port_tifi", "port_tozu"],
+      "primary_commodity": "essentials",
+      "profit_margin": "medium",
+      "difficulty": "easy"
+    }
+  ]
+}
