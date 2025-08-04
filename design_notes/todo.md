@@ -92,7 +92,13 @@
 ## Technical Infrastructure
 
 ### Database Design
-- [ ] Player table schema
+- [x] Database schema design and creation
+- [x] User authentication system (register/login)
+- [x] Session management with Express sessions
+- [x] PostgreSQL connection setup
+- [x] User registration and login endpoints
+- [x] Database setup automation script
+- [ ] Player table schema implementation
 - [ ] Ship configurations and upgrades
 - [ ] Port ownership and upgrade tracking
 - [ ] Colony and population management
